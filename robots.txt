@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iwmvp.cn/sitemap.xml
